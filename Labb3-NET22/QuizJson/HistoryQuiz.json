@@ -1,0 +1,60 @@
+{
+  "Title": "History Quiz",
+  "Questions": [
+    {
+      "Statement": "Who Killed Adolf Hitler?",
+      "Answers": [
+        "Adolf Hitler",
+        "Theodore Roosevelt",
+        "Franklin Munroe"
+      ],
+      "CorrectAnswer": 0
+    },
+    {
+      "Statement": "In which country did dessert storm take place?",
+      "Answers": [
+        "Bosnia",
+        "Iraq",
+        "Afghanistan"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "In what year did the Japanese attack yhe United states",
+      "Answers": [
+        "1941",
+        "2007",
+        "2022"
+      ],
+      "CorrectAnswer": 0
+    },
+    {
+      "Statement": "What year did WW2 end?",
+      "Answers": [
+        "1567",
+        "1945",
+        "0000"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "Who abolished slavery in America?",
+      "Answers": [
+        "Barack Obama",
+        "Abraham Lincoln",
+        "Donald J Trump"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "Who started WW2?",
+      "Answers": [
+        "Sweden",
+        "Turkey",
+        "Germany"
+      ],
+      "CorrectAnswer": 2
+    }
+  ],
+  "Randomizer": {}
+}

@@ -1,0 +1,60 @@
+{
+  "Title": "Kassuar Quiz",
+  "Questions": [
+    {
+      "Statement": "What is Kassuar's last name'?",
+      "Answers": [
+        "Al feyli",
+        "Alkattan",
+        "Landlös"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "What does Kassuar study?",
+      "Answers": [
+        ".NET",
+        "Frontend",
+        ".NET Cloud"
+      ],
+      "CorrectAnswer": 2
+    },
+    {
+      "Statement": "Where does Kassuar come from ?",
+      "Answers": [
+        "Sweden",
+        "Iraq",
+        "Turkey"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "What is Kassuar?",
+      "Answers": [
+        "Human",
+        "No one knows",
+        "Alien"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "What is Kassuar's catchfrase'?",
+      "Answers": [
+        "Lägg ägg",
+        "habibi",
+        "fuck you"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "What is the goal of Kassuar?",
+      "Answers": [
+        "To become a Gym Leader",
+        "To have a kebab cart",
+        "To finish studies"
+      ],
+      "CorrectAnswer": 1
+    }
+  ],
+  "Randomizer": {}
+}

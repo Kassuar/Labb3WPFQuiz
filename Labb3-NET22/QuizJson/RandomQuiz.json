@@ -1,0 +1,60 @@
+{
+  "Title": "Random Quiz",
+  "Questions": [
+    {
+      "Statement": "What is Robin's drink'?",
+      "Answers": [
+        "Coffe",
+        "Red bull",
+        "Tea"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "Who does Robin blame if his stuff breaks?",
+      "Answers": [
+        "Himself",
+        "Kassuar",
+        "God"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "What is C#",
+      "Answers": [
+        "Syntax language",
+        "I don't know'",
+        "Food"
+      ],
+      "CorrectAnswer": 0
+    },
+    {
+      "Statement": "What is 1 + 1?",
+      "Answers": [
+        "11",
+        "2",
+        "Jeffrey"
+      ],
+      "CorrectAnswer": 1
+    },
+    {
+      "Statement": "Which food is best?",
+      "Answers": [
+        "Kebab",
+        "Knäckebröd",
+        "Skagen"
+      ],
+      "CorrectAnswer": 0
+    },
+    {
+      "Statement": "Who is a better player?",
+      "Answers": [
+        "Messi",
+        "Roaldo",
+        "MBape"
+      ],
+      "CorrectAnswer": 1
+    }
+  ],
+  "Randomizer": {}
+}
